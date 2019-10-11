@@ -8,3 +8,5 @@
 ### データ
 - [左辺(描画条件)](https://github.com/TammyBee/RimWorldMod_DetailPortraits/wiki/%E5%B7%A6%E8%BE%BA(%E6%8F%8F%E7%94%BB%E6%9D%A1%E4%BB%B6)%E3%81%AE%E4%B8%80%E8%A6%A7)
 - [演算子(描画条件)](https://github.com/TammyBee/RimWorldMod_DetailPortraits/wiki/%E6%BC%94%E7%AE%97%E5%AD%90%E3%81%AE%E4%B8%80%E8%A6%A7)
+### その他
+- [JobとToil番号について](https://github.com/TammyBee/RimWorldMod_DetailPortraits/wiki/Job%E3%81%A8Toil%E7%95%AA%E5%8F%B7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
